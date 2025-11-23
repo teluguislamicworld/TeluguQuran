@@ -1,4 +1,4 @@
-package com.shabeer.al_qurantelugu
+package com.shabeer.al_qurantelugu.main
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
